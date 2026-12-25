@@ -4,169 +4,611 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Ra1nveil_911 · Portfolio</title>
-  <meta name="description" content="喜欢 vibecoding 做创意项目。Visual FX, visual servoing, interactive typography and 3D scenes." />
+  <meta name="description" content="Ra1nveil_911 的作品集：游戏与互动世界、视觉特效、3D 场景与创意工具。" />
+  <meta name="author" content="Ra1nveil-911" />
+  <link rel="canonical" href="https://ra1nveil-911.github.io/ra1nveil-portfolio/" />
   <style>
     :root {
-      --bg: #f6f8f8;
+      --bg: #f4f7f7;
       --paper: #ffffff;
-      --ink: #16211f;
-      --muted: #5d6b68;
-      --line: #dde7e5;
-      --teal: #0f9d8f;
-      --cyan: #38bdb0;
-      --soft: #e7f3f1;
-      --shadow: 0 10px 30px rgba(22, 33, 31, 0.08);
-      --radius: 18px;
+      --ink: #14201e;
+      --muted: #5a6865;
+      --line: #d7e4e1;
+      --teal: #0d8f83;
+      --teal-deep: #0a6f66;
+      --cyan: #3bb8ab;
+      --soft: #e6f3f1;
+      --shadow: 0 14px 36px rgba(20, 32, 30, 0.09);
+      --radius: 20px;
+      --focus: 0 0 0 3px rgba(13, 143, 131, 0.28);
     }
+
     * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
     html, body { margin: 0; padding: 0; }
     body {
+      font-family: "Iowan Old Style", "Palatino Linotype", Palatino, "Songti SC",
+        "Noto Serif SC", "Source Han Serif SC", Georgia, serif;
+      background:
+        radial-gradient(1200px 480px at 8% -10%, rgba(59, 184, 171, 0.14), transparent 55%),
+        radial-gradient(900px 420px at 100% 0%, rgba(13, 143, 131, 0.08), transparent 50%),
+        var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    .sans {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
         "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
-      background: var(--bg);
-      color: var(--ink);
-      line-height: 1.6;
-      -webkit-font-smoothing: antialiased;
     }
-    .wrap { max-width: 1040px; margin: 0 auto; padding: 56px 24px 72px; }
-    header { margin-bottom: 40px; }
+
+    a { color: inherit; }
+    a:focus-visible, button:focus-visible {
+      outline: none;
+      box-shadow: var(--focus);
+    }
+
+    .wrap {
+      width: min(1120px, calc(100% - 40px));
+      margin: 0 auto;
+      padding: 48px 0 80px;
+    }
+
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 42px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+        "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      font-weight: 650;
+      letter-spacing: -0.02em;
+    }
+    .mark {
+      width: 28px;
+      height: 28px;
+      border-radius: 9px;
+      background: linear-gradient(145deg, var(--cyan), var(--teal-deep));
+      box-shadow: 0 6px 16px rgba(13, 143, 131, 0.28);
+    }
+    .top-link {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+        "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      font-size: 14px;
+      color: var(--teal-deep);
+      text-decoration: none;
+      border: 1px solid var(--line);
+      background: rgba(255, 255, 255, 0.72);
+      border-radius: 999px;
+      padding: 8px 14px;
+    }
+    .top-link:hover { border-color: var(--cyan); background: var(--paper); }
+
+    header { margin-bottom: 36px; }
     .eyebrow {
-      display: inline-flex; align-items: center; gap: 8px;
-      color: var(--teal); font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase;
-      margin-bottom: 16px;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--teal);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+        "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      font-size: 12px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      margin-bottom: 18px;
     }
-    .eyebrow::before { content: ""; width: 22px; height: 2px; background: var(--teal); border-radius: 2px; }
-    h1 { font-size: clamp(34px, 6vw, 52px); line-height: 1.1; margin: 0 0 14px; letter-spacing: -0.02em; }
-    .intro { max-width: 620px; color: var(--muted); font-size: 17px; margin: 0; }
-    .meta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px; }
+    .eyebrow::before {
+      content: "";
+      width: 28px;
+      height: 2px;
+      background: var(--teal);
+      border-radius: 2px;
+    }
+    h1 {
+      font-size: clamp(40px, 7vw, 68px);
+      line-height: 0.98;
+      margin: 0 0 18px;
+      letter-spacing: -0.035em;
+      font-weight: 600;
+    }
+    .intro {
+      max-width: 640px;
+      color: var(--muted);
+      font-size: clamp(16px, 2.2vw, 19px);
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+        "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      line-height: 1.7;
+    }
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 24px;
+    }
     .pill {
-      background: var(--paper); border: 1px solid var(--line); border-radius: 999px;
-      padding: 8px 14px; font-size: 14px; color: var(--muted);
+      background: rgba(255, 255, 255, 0.78);
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 8px 14px;
+      font-size: 13px;
+      color: var(--muted);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+        "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
     }
-    .section-title { display: flex; align-items: baseline; justify-content: space-between; margin: 36px 0 18px; }
-    .section-title h2 { font-size: 20px; margin: 0; letter-spacing: -0.01em; }
-    .section-title span { color: var(--muted); font-size: 13px; }
-    .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
-    @media (max-width: 860px) { .grid { grid-template-columns: repeat(2, 1fr); } }
-    @media (max-width: 560px) { .grid { grid-template-columns: 1fr; } }
+
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      margin: 8px 0 28px;
+      position: sticky;
+      top: 0;
+      z-index: 5;
+      padding: 12px 0;
+      background: linear-gradient(to bottom, rgba(244, 247, 247, 0.96), rgba(244, 247, 247, 0.88));
+      backdrop-filter: blur(10px);
+    }
+    .filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .filter {
+      appearance: none;
+      border: 1px solid var(--line);
+      background: var(--paper);
+      color: var(--muted);
+      border-radius: 999px;
+      padding: 9px 14px;
+      font: inherit;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+        "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      font-size: 13px;
+      cursor: pointer;
+      transition: background .16s ease, color .16s ease, border-color .16s ease;
+    }
+    .filter:hover { border-color: var(--cyan); color: var(--ink); }
+    .filter[aria-pressed="true"] {
+      background: var(--ink);
+      border-color: var(--ink);
+      color: #f4fbfa;
+    }
+    .count {
+      color: var(--muted);
+      font-size: 13px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+        "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    }
+
+    .group { margin-bottom: 42px; }
+    .group[hidden] { display: none; }
+    .section-title {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      margin: 0 0 18px;
+    }
+    .section-title h2 {
+      font-size: clamp(22px, 3vw, 28px);
+      margin: 0;
+      letter-spacing: -0.02em;
+      font-weight: 600;
+    }
+    .section-title span {
+      color: var(--muted);
+      font-size: 13px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+        "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+
     .card {
-      background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius);
-      padding: 22px; text-decoration: none; color: inherit; display: flex; flex-direction: column; gap: 12px;
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      min-height: 100%;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
       transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
     }
-    .card:hover { transform: translateY(-4px); box-shadow: var(--shadow); border-color: var(--cyan); }
-    .card .tag { font-size: 12px; color: var(--teal); letter-spacing: 0.06em; text-transform: uppercase; }
-    .card h3 { margin: 0; font-size: 18px; line-height: 1.35; }
-    .card p { margin: 0; color: var(--muted); font-size: 14px; }
-    .card .foot { margin-top: auto; display: flex; justify-content: space-between; align-items: center; }
-    .card .repo { font-size: 13px; color: var(--muted); }
-    .card .open { font-size: 13px; color: var(--teal); font-weight: 600; }
-    .card.wip { background: #fbfcfc; }
-    .card.wip:hover { transform: none; box-shadow: none; }
-    .badge { font-size: 12px; color: var(--muted); background: var(--soft); border-radius: 999px; padding: 4px 10px; }
-    footer { margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; color: var(--muted); font-size: 14px; }
+    .card:hover, .card:focus-within {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow);
+      border-color: var(--cyan);
+    }
+    .card-main {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      padding: 22px 22px 12px;
+      text-decoration: none;
+      color: inherit;
+      flex: 1;
+    }
+    .card .tag {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+        "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      font-size: 11px;
+      color: var(--teal);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    .card h3 {
+      margin: 0;
+      font-size: 20px;
+      line-height: 1.3;
+      letter-spacing: -0.02em;
+      font-weight: 600;
+    }
+    .card h3 small {
+      display: block;
+      margin-top: 4px;
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 500;
+      letter-spacing: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+        "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    }
+    .card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.65;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+        "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    }
+    .foot {
+      margin-top: auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      padding: 14px 22px 18px;
+      border-top: 1px solid #eef4f3;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+        "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    }
+    .repo {
+      font-size: 12px;
+      color: var(--muted);
+      text-decoration: none;
+      min-width: 0;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+    .repo:hover { color: var(--teal-deep); text-decoration: underline; }
+    .open {
+      flex: none;
+      font-size: 13px;
+      color: var(--teal);
+      font-weight: 650;
+      text-decoration: none;
+    }
+    .open:hover { color: var(--teal-deep); }
+    .badge {
+      flex: none;
+      font-size: 11px;
+      color: var(--teal-deep);
+      background: var(--soft);
+      border-radius: 999px;
+      padding: 4px 9px;
+      letter-spacing: 0.02em;
+    }
+
+    footer {
+      margin-top: 20px;
+      padding-top: 24px;
+      border-top: 1px solid var(--line);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      justify-content: space-between;
+      color: var(--muted);
+      font-size: 14px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+        "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    }
     footer a { color: var(--teal); text-decoration: none; }
     footer a:hover { text-decoration: underline; }
+
+    @media (max-width: 960px) {
+      .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 680px) {
+      .wrap { width: min(1120px, calc(100% - 28px)); padding: 28px 0 56px; }
+      .topbar { margin-bottom: 28px; }
+      .grid { grid-template-columns: 1fr; gap: 14px; }
+      .toolbar { position: static; padding: 0; background: none; backdrop-filter: none; }
+      .filter { padding: 10px 13px; }
+      .card-main { padding: 18px 18px 10px; }
+      .foot { padding: 12px 18px 16px; }
+      h1 { font-size: 40px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .card, .filter { transition: none; }
+      .card:hover, .card:focus-within { transform: none; }
+    }
   </style>
 </head>
 <body>
   <main class="wrap">
+    <div class="topbar">
+      <a class="brand" href="./">
+        <span class="mark" aria-hidden="true"></span>
+        Ra1nveil_911
+      </a>
+      <a class="top-link" href="https://github.com/Ra1nveil-911" target="_blank" rel="noopener">GitHub</a>
+    </div>
+
     <header>
       <div class="eyebrow">Portfolio · Portal</div>
-      <h1>Ra1nveil_911</h1>
-      <p class="intro">喜欢 vibecoding 做创意项目。这里汇集互动视觉、视觉伺服仿真、字体实验与 3D 场景作品。</p>
+      <h1>游戏、互动世界<br />与视觉实验</h1>
+      <p class="intro">喜欢用 vibecoding 做可玩、可点、可走进去的作品。这里汇集合作冒险、塔防与跑酷，以及视觉特效、Three.js 场景和创意工具。</p>
       <div class="meta">
         <span class="pill">Static HTML · GitHub Pages</span>
-        <span class="pill">TypeScript / JavaScript / HTML</span>
-        <span class="pill">Three.js · Canvas · Vite</span>
+        <span class="pill">15 live works</span>
+        <span class="pill">Three.js · Canvas · Godot · H5</span>
       </div>
     </header>
 
-    <section>
+    <div class="toolbar">
+      <div class="filters" role="tablist" aria-label="作品分类">
+        <button class="filter" type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button class="filter" type="button" data-filter="games" aria-pressed="false">游戏与互动世界</button>
+        <button class="filter" type="button" data-filter="visual" aria-pressed="false">视觉特效 · 3D · 工具</button>
+      </div>
+      <div class="count" id="work-count">15 件作品</div>
+    </div>
+
+    <section class="group" data-group="games" id="games">
       <div class="section-title">
-        <h2>Live Projects</h2>
-        <span>Published demos</span>
+        <h2>游戏与互动世界</h2>
+        <span>Games &amp; Interactive Worlds</span>
       </div>
       <div class="grid">
-        <a class="card" href="https://pengrunyi.github.io/visual-fx/" target="_blank" rel="noopener">
-          <span class="tag">Visual FX</span>
-          <h3>Visual FX 视觉特效合集</h3>
-          <p>12 个互动视觉场景，Canvas 动效与随机化实验集合。</p>
+        <article class="card">
+          <a class="card-main" href="https://ra1nveil-911.github.io/twinstars/" target="_blank" rel="noopener">
+            <span class="tag">3D Co-op · Landscape</span>
+            <h3>双星旅人 · TwinStars<small>一机双人、横屏触控的 3D 合作冒险</small></h3>
+            <p>两名旅人共用一块屏幕，在横屏触控里一起穿过 3D 关卡。</p>
+          </a>
           <div class="foot">
-            <span class="repo">Pengrunyi/visual-fx</span>
-            <span class="open">Open →</span>
+            <a class="repo" href="https://github.com/Ra1nveil-911/twinstars" target="_blank" rel="noopener">Ra1nveil-911/twinstars</a>
+            <a class="open" href="https://ra1nveil-911.github.io/twinstars/" target="_blank" rel="noopener">Play →</a>
           </div>
-        </a>
-        <a class="card" href="https://pengrunyi.github.io/visual-servo-lab/" target="_blank" rel="noopener">
-          <span class="tag">Robotics · Simulation</span>
-          <h3>Visual Servo Lab 视觉伺服实验台</h3>
-          <p>IBVS / PBVS 对照仿真，观察视觉伺服控制在图像空间与位置空间的表现。</p>
+        </article>
+
+        <article class="card">
+          <a class="card-main" href="https://ra1nveil-911.github.io/lantern-river-td/" target="_blank" rel="noopener">
+            <span class="tag">Tower Defense</span>
+            <h3>灯河夜谭 · 梦境塔防<small>原创中式梦境塔防</small></h3>
+            <p>八张地图、四位守梦人、七十六波夜魇，沿着灯河守住梦境。</p>
+          </a>
           <div class="foot">
-            <span class="repo">Pengrunyi/visual-servo-lab</span>
-            <span class="open">Open →</span>
+            <a class="repo" href="https://github.com/Ra1nveil-911/lantern-river-td" target="_blank" rel="noopener">Ra1nveil-911/lantern-river-td</a>
+            <a class="open" href="https://ra1nveil-911.github.io/lantern-river-td/" target="_blank" rel="noopener">Play →</a>
           </div>
-        </a>
-        <a class="card" href="https://pengrunyi.github.io/playboi-carti-/" target="_blank" rel="noopener">
-          <span class="tag">Interactive Typography</span>
-          <h3>WLR 八指视觉实验</h3>
-          <p>专辑封面互动装置，模拟 TouchDesigner 式视觉编辑体验。</p>
+        </article>
+
+        <article class="card">
+          <a class="card-main" href="https://ra1nveil-911.github.io/starwave-rush/" target="_blank" rel="noopener">
+            <span class="tag">3D Endless Runner</span>
+            <h3>星轨电台 · Starwave Rush<small>五位信使的云端 3D 无限跑酷</small></h3>
+            <p>在云端轨道上疾驰，切换信使，把电波送到更远的地方。</p>
+          </a>
           <div class="foot">
-            <span class="repo">Pengrunyi/playboi-carti-</span>
-            <span class="open">Open →</span>
+            <a class="repo" href="https://github.com/Ra1nveil-911/starwave-rush" target="_blank" rel="noopener">Ra1nveil-911/starwave-rush</a>
+            <a class="open" href="https://ra1nveil-911.github.io/starwave-rush/" target="_blank" rel="noopener">Play →</a>
           </div>
-        </a>
+        </article>
+
+        <article class="card">
+          <a class="card-main" href="https://github.com/Ra1nveil-911/skybound-town" target="_blank" rel="noopener">
+            <span class="tag">Windows · GitHub · Godot 4.7.2</span>
+            <h3>云端童话镇<small>四章飞行冒险与海岛探索</small></h3>
+            <p>桌面版下载。Godot 4.7.2 · Windows x64，从 GitHub 获取安装包。</p>
+          </a>
+          <div class="foot">
+            <a class="repo" href="https://github.com/Ra1nveil-911/skybound-town" target="_blank" rel="noopener">Ra1nveil-911/skybound-town</a>
+            <a class="open" href="https://github.com/Ra1nveil-911/skybound-town" target="_blank" rel="noopener">GitHub →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <a class="card-main" href="https://ra1nveil-911.github.io/undertone-mobile/" target="_blank" rel="noopener">
+            <span class="tag">Interactive · Mobile &amp; Desktop</span>
+            <h3>回声层 II · 凝视<small>手机与桌面浏览器版互动作品</small></h3>
+            <p>为触控和键鼠都准备好的凝视体验，打开浏览器即可进入。</p>
+          </a>
+          <div class="foot">
+            <a class="repo" href="https://github.com/Ra1nveil-911/undertone-mobile" target="_blank" rel="noopener">Ra1nveil-911/undertone-mobile</a>
+            <a class="open" href="https://ra1nveil-911.github.io/undertone-mobile/" target="_blank" rel="noopener">Open →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <a class="card-main" href="https://ra1nveil-911.github.io/boji-club/" target="_blank" rel="noopener">
+            <span class="tag">Pixel Action · Landscape</span>
+            <h3>搏击俱乐部<small>横屏像素动作游戏</small></h3>
+            <p>横过来拿起手机，用像素拳脚打完这一场。</p>
+          </a>
+          <div class="foot">
+            <a class="repo" href="https://github.com/Ra1nveil-911/boji-club" target="_blank" rel="noopener">Ra1nveil-911/boji-club</a>
+            <a class="open" href="https://ra1nveil-911.github.io/boji-club/" target="_blank" rel="noopener">Play →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <a class="card-main" href="https://ra1nveil-911.github.io/fight-club-h5/" target="_blank" rel="noopener">
+            <span class="tag">H5 Action · Landscape</span>
+            <h3>Come2WUTOPIA<small>原创横屏 H5 动作游戏</small></h3>
+            <p>原创横屏动作，浏览器即开即玩。</p>
+          </a>
+          <div class="foot">
+            <a class="repo" href="https://github.com/Ra1nveil-911/fight-club-h5" target="_blank" rel="noopener">Ra1nveil-911/fight-club-h5</a>
+            <a class="open" href="https://ra1nveil-911.github.io/fight-club-h5/" target="_blank" rel="noopener">Play →</a>
+          </div>
+        </article>
       </div>
     </section>
 
-    <section>
+    <section class="group" data-group="visual" id="visual">
       <div class="section-title">
-        <h2>Work in Progress</h2>
-        <span>Other repositories</span>
+        <h2>视觉特效 · 3D · 创意工具</h2>
+        <span>Visual FX, 3D &amp; Creative Tools</span>
       </div>
       <div class="grid">
-        <div class="card wip">
-          <span class="tag">Typography Lab</span>
-          <h3>Glitch Type Lab</h3>
-          <p>GLITCH TYPE 创意字体工作站，Canvas 特效、种子随机化与图片/视频导出。</p>
-          <div class="foot"><span class="repo">Pengrunyi/glitch-type-lab</span><span class="badge">WIP</span></div>
-        </div>
-        <div class="card wip">
-          <span class="tag">Collage Editor</span>
-          <h3>Paperplay</h3>
-          <p>本地拼贴海报编辑器，可编辑图层、构图变体与 PNG/JPG 导出。</p>
-          <div class="foot"><span class="repo">Pengrunyi/paperplay</span><span class="badge">WIP</span></div>
-        </div>
-        <div class="card wip">
-          <span class="tag">Three.js Scene</span>
-          <h3>CyberLab</h3>
-          <p>赛博朋克实验室与雨夜巨型城市，基于 Three.js、TypeScript 与 Vite。</p>
-          <div class="foot"><span class="repo">Pengrunyi/cyberlab</span><span class="badge">WIP</span></div>
-        </div>
-        <div class="card wip">
-          <span class="tag">Interactive Guide</span>
-          <h3>Cocktail Guide</h3>
-          <p>20 款经典鸡尾酒互动指南：配方、教程与调制动画。</p>
-          <div class="foot"><span class="repo">Pengrunyi/cocktail-guide</span><span class="badge">WIP</span></div>
-        </div>
-        <div class="card wip">
-          <span class="tag">Miniature 3D</span>
-          <h3>Rainy Corner</h3>
-          <p>Three.js 搭建的互动微型 3D 便利店雨夜场景。</p>
-          <div class="foot"><span class="repo">Pengrunyi/rainy-corner</span><span class="badge">WIP</span></div>
-        </div>
-        <div class="card wip">
-          <span class="tag">Cyber Visual</span>
-          <h3>Cyber Visual Sketch</h3>
-          <p>Codex 生成的赛博视觉实验项目。</p>
-          <div class="foot"><span class="repo">Pengrunyi/-</span><span class="badge">WIP</span></div>
-        </div>
+        <article class="card">
+          <a class="card-main" href="https://ra1nveil-911.github.io/visual-fx/" target="_blank" rel="noopener">
+            <span class="tag">Visual FX</span>
+            <h3>视觉特效合集 · Visual FX<small>互动视觉特效作品合集</small></h3>
+            <p>一组可点可玩的视觉场景，把动效实验收进同一个入口。</p>
+          </a>
+          <div class="foot">
+            <a class="repo" href="https://github.com/Ra1nveil-911/visual-fx" target="_blank" rel="noopener">Ra1nveil-911/visual-fx</a>
+            <a class="open" href="https://ra1nveil-911.github.io/visual-fx/" target="_blank" rel="noopener">Open →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <a class="card-main" href="https://ra1nveil-911.github.io/visual-servo-lab/" target="_blank" rel="noopener">
+            <span class="tag">Robotics · Simulation</span>
+            <h3>视觉伺服实验台 · Visual Servo Lab<small>视觉伺服交互实验台</small></h3>
+            <p>对照观察图像空间与位置空间里的视觉伺服控制。</p>
+          </a>
+          <div class="foot">
+            <a class="repo" href="https://github.com/Ra1nveil-911/visual-servo-lab" target="_blank" rel="noopener">Ra1nveil-911/visual-servo-lab</a>
+            <a class="open" href="https://ra1nveil-911.github.io/visual-servo-lab/" target="_blank" rel="noopener">Open →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <a class="card-main" href="https://ra1nveil-911.github.io/playboi-carti-/" target="_blank" rel="noopener">
+            <span class="tag">Interactive Installation</span>
+            <h3>WLR / Eight Fingers<small>八指视觉实验</small></h3>
+            <p>模拟 TouchDesigner 的视觉编辑体验装置，用八指去拨动画面。</p>
+          </a>
+          <div class="foot">
+            <a class="repo" href="https://github.com/Ra1nveil-911/playboi-carti-" target="_blank" rel="noopener">Ra1nveil-911/playboi-carti-</a>
+            <a class="open" href="https://ra1nveil-911.github.io/playboi-carti-/" target="_blank" rel="noopener">Open →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <a class="card-main" href="https://ra1nveil-911.github.io/cyberlab/" target="_blank" rel="noopener">
+            <span class="tag">Three.js · Cyber City</span>
+            <h3>CYBERLAB<small>夜城实验室</small></h3>
+            <p>Three.js 赛博实验室与雨夜都市，走进灯火和潮湿的街道。</p>
+          </a>
+          <div class="foot">
+            <a class="repo" href="https://github.com/Ra1nveil-911/cyberlab" target="_blank" rel="noopener">Ra1nveil-911/cyberlab</a>
+            <a class="open" href="https://ra1nveil-911.github.io/cyberlab/" target="_blank" rel="noopener">Open →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <a class="card-main" href="https://ra1nveil-911.github.io/glitch-type-lab/" target="_blank" rel="noopener">
+            <span class="tag">Typography Lab</span>
+            <h3>GLITCH TYPE<small>Digital Chaos Lab</small></h3>
+            <p>故障风字体工作台，支持图片与视频导出。</p>
+          </a>
+          <div class="foot">
+            <a class="repo" href="https://github.com/Ra1nveil-911/glitch-type-lab" target="_blank" rel="noopener">Ra1nveil-911/glitch-type-lab</a>
+            <a class="open" href="https://ra1nveil-911.github.io/glitch-type-lab/" target="_blank" rel="noopener">Open →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <a class="card-main" href="https://ra1nveil-911.github.io/paperplay/" target="_blank" rel="noopener">
+            <span class="tag">Collage Editor</span>
+            <h3>Paperplay<small>拼出你的声音</small></h3>
+            <p>本地拼贴海报编辑器，把图层、构图和声音感拼在一张纸上。</p>
+          </a>
+          <div class="foot">
+            <a class="repo" href="https://github.com/Ra1nveil-911/paperplay" target="_blank" rel="noopener">Ra1nveil-911/paperplay</a>
+            <a class="open" href="https://ra1nveil-911.github.io/paperplay/" target="_blank" rel="noopener">Open →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <a class="card-main" href="https://ra1nveil-911.github.io/rainy-corner/" target="_blank" rel="noopener">
+            <span class="tag">Miniature 3D</span>
+            <h3>雨夜 · 灯里便利店<small>Three.js 微缩 3D 便利店场景</small></h3>
+            <p>雨夜里的一间小店，灯光、货架和街角都缩进可转动的微缩世界。</p>
+          </a>
+          <div class="foot">
+            <a class="repo" href="https://github.com/Ra1nveil-911/rainy-corner" target="_blank" rel="noopener">Ra1nveil-911/rainy-corner</a>
+            <a class="open" href="https://ra1nveil-911.github.io/rainy-corner/" target="_blank" rel="noopener">Open →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <a class="card-main" href="https://ra1nveil-911.github.io/cocktail-guide/" target="_blank" rel="noopener">
+            <span class="tag">Interactive Guide</span>
+            <h3>杯中课 · 午夜调酒指南<small>20 款经典鸡尾酒</small></h3>
+            <p>交互配方与动画教程，从杯口一路看到调制完成。</p>
+          </a>
+          <div class="foot">
+            <a class="repo" href="https://github.com/Ra1nveil-911/cocktail-guide" target="_blank" rel="noopener">Ra1nveil-911/cocktail-guide</a>
+            <a class="open" href="https://ra1nveil-911.github.io/cocktail-guide/" target="_blank" rel="noopener">Open →</a>
+          </div>
+        </article>
       </div>
     </section>
 
     <footer>
-      <span>© 2026 Ra1nveil_911 · Built with static HTML/CSS, no build step.</span>
-      <a href="https://github.com/Pengrunyi" target="_blank" rel="noopener">GitHub →</a>
+      <span>© 2026 Ra1nveil_911 · Built with static HTML/CSS/JS, no build step.</span>
+      <a href="https://github.com/Ra1nveil-911" target="_blank" rel="noopener">github.com/Ra1nveil-911 →</a>
     </footer>
   </main>
+
+  <script>
+    (function () {
+      var buttons = Array.prototype.slice.call(document.querySelectorAll(".filter"));
+      var groups = Array.prototype.slice.call(document.querySelectorAll(".group"));
+      var countEl = document.getElementById("work-count");
+
+      function applyFilter(name) {
+        var visible = 0;
+        groups.forEach(function (group) {
+          var show = name === "all" || group.getAttribute("data-group") === name;
+          group.hidden = !show;
+          if (show) visible += group.querySelectorAll(".card").length;
+        });
+        buttons.forEach(function (button) {
+          button.setAttribute("aria-pressed", button.getAttribute("data-filter") === name ? "true" : "false");
+        });
+        countEl.textContent = visible + " 件作品";
+      }
+
+      buttons.forEach(function (button) {
+        button.addEventListener("click", function () {
+          applyFilter(button.getAttribute("data-filter"));
+        });
+      });
+    })();
+  </script>
 </body>
 </html>
